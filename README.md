@@ -1,2 +1,3 @@
 # sandboxels-no-garbage
-anything on sandboxels but no garbage or mods
+
+Everything in Sandboxels but any junk or mods. 
